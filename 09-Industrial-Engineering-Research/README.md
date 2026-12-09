@@ -1,7 +1,25 @@
 # Industrial Engineering Research — Punto Pago
 
-Individual undergraduate thesis, Universidad Tecnológica de Panamá, August 2024. Fintech analytics and market positioning. Figures are representative/simulated according to the author; not verified corporate performance. Full thesis withheld from public distribution pending privacy review.
+**Individual undergraduate thesis, Universidad Tecnológica de Panamá, August 2024**
 
-## Status
+## Objective
 
-Documentation entry. Original project files are pending transfer and review. No new experimental results are claimed.
+Examine strategic positioning of the Punto Pago Mastercard in the Panamanian market.
+
+## Methods and technologies
+
+Industrial engineering, fintech, business analytics and financial modeling.
+
+## Findings and limitations
+
+Figures are representative or simulated according to the author, not independently verified corporate performance. Original thesis is in Spanish and contains personal information; distribution requires appropriate privacy and third-party permissions.
+
+## Original project files
+
+- [ISMAEL REV. ESPA - Final Version(6).pdf](ISMAEL%20REV.%20ESPA%20-%20Final%20Version%286%29.pdf)
+
+## Attribution
+
+Ismael Alberto Wing Estribi; advisor Iván Martínez.
+
+Original academic materials are preserved. Reported findings are from the original work and have not been independently reproduced for this portfolio. No new experimental results or third-party license rights are claimed.
