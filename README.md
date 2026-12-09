@@ -1,19 +1,32 @@
 # AI, Engineering & Research Portfolio
 
-Ismael Alberto Wing Estribi | Selected academic and computational projects
+**Ismael Alberto Wing Estribi** | Selected academic and computational projects
+
+This portfolio brings together nine projects spanning machine learning, statistical analysis, software development and industrial engineering research. It documents an academic progression from industrial engineering and financial technology toward data science and applied AI.
 
 ## Project index
 
-- [EficienciaPA — Vehicle Fuel Economy Prediction](01-EficienciaPA/): Collaborative academic project. EPA/DOE vehicle data; regression and tree-based models, fuel economy and estimated fuel costs in Panama.
-- [Medical Insurance Cost Prediction](02-Medical-Insurance-Cost-Prediction/): Individual coursework notebook; comparison of linear regression, SVR, decision tree, random forest and MLP. Original assignment dates to 2024; revision date not established.
-- [Supplier Performance Analysis](03-Supplier-Performance-Analysis/): Collaborative graduate coursework. Multiple regression, PCA and clustering on simulated supplier data; not actual company records.
-- [Data Quality and Data Leakage](04-Data-Quality-and-Data-Leakage/): Individual academic exercise in data cleaning and the effect of post-outcome features on evaluation.
-- [HotDog Desktop Application](05-CSharp-HotDog-Application/): Individual C# Windows Forms application, as confirmed by Ismael Wing. Event-driven interaction and collision logic.
-- [PCA of Commercial Performance](06-PCA-Commercial-Performance/): Two-author academic exercise; synthetic commercial performance data and dimensionality reduction.
-- [California Housing — Predictive Modeling](07-California-Housing/): Collaborative academic exercise using the California Housing benchmark and regression models.
-- [Wine Classification](08-Wine-Classification/): Collaborative academic exercise in supervised classification and model evaluation.
-- [Industrial Engineering Research — Punto Pago](09-Industrial-Engineering-Research/): Individual undergraduate thesis, Universidad Tecnológica de Panamá, August 2024. Fintech analytics and market positioning. Figures are representative/simulated according to the author; not verified corporate performance. Full thesis withheld from public distribution pending privacy review.
+| Project | Focus | Selected reported finding | Authorship |
+| --- | --- | --- | --- |
+| [01 — EficienciaPA](01-EficienciaPA/) | Vehicle fuel economy; regression and random forest | MAE 1.344 mpg; R² 0.857 | Collaborative |
+| [02 — Medical Insurance Cost Prediction](02-Medical-Insurance-Cost-Prediction/) | Regression, SVR, MLP and cross-validation | CV-selected SVR: test R² 0.8979 | Individual |
+| [03 — Supplier Performance Analysis](03-Supplier-Performance-Analysis/) | Multiple regression, PCA and clustering | Regression R² 0.854 on simulated data | Collaborative |
+| [04 — Data Quality and Data Leakage](04-Data-Quality-and-Data-Leakage/) | Preprocessing and evaluation integrity | Demonstrates artificially inflated accuracy from post-outcome information | Individual |
+| [05 — HotDog Desktop Application](05-CSharp-HotDog-Application/) | C#, Windows Forms, .NET 8, event-driven programming | Interactive desktop application | Individual |
+| [06 — PCA of Commercial Performance](06-PCA-Commercial-Performance/) | Dimensionality reduction | Two PCs explain 98.02% of variance in synthetic data | Collaborative |
+| [07 — California Housing](07-California-Housing/) | Predictive modeling and regression benchmarks | Random forest MAE 0.328 in USD 100,000 units | Collaborative |
+| [08 — Wine Classification](08-Wine-Classification/) | Supervised classification and model evaluation | Mean cross-validation accuracy 97.86% | Collaborative |
+| [09 — Industrial Engineering Research](09-Industrial-Engineering-Research/) | Undergraduate thesis; fintech and market positioning | Strategic analysis of the Punto Pago Mastercard in Panama | Individual |
 
-## Status
+## Technical areas
 
-Project documentation is being assembled. Original source files are not yet present unless explicitly listed in the corresponding folder. Results have not been independently reproduced. Collaborative work retains original attribution. No license to third-party materials is granted.
+Python, pandas, scikit-learn, regression, classification, cross-validation, principal component analysis, clustering, data quality, C#, Windows Forms and quantitative business analysis.
+
+## How to review
+
+Open any project above for its objective, methods, findings, limitations, attribution and direct links to its original academic materials. The notebooks, report, spreadsheet, presentation, software archive and thesis are preserved in their original formats. Some materials are in Spanish.
+
+## Research integrity and reproducibility
+
+The twelve original project files have been uploaded and their Git blob hashes checked against the supplied originals. Reported findings come from the original academic work and have not been independently reproduced for this portfolio. Model results should be interpreted in light of the limitations described in each project. Simulated supplier and commercial data, and representative thesis figures, are not verified corporate performance. Collaborative work retains its original attribution; no sole authorship of group projects or license to third-party materials is claimed.
+
